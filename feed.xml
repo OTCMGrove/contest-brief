@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>PG-SER Weekly Contest Brief</title>
+  <link href="https://otcmgrove.github.io/contest-brief/"/>
+  <link rel="self" href="https://otcmgrove.github.io/contest-brief/feed.xml"/>
+  <id>https://otcmgrove.github.io/contest-brief/</id>
+  <updated>2026-12-16T12:00:00Z</updated>
+  <author><name>Perpetual Grove (PG-SER)</name></author>
+  <entry>
+    <title>Issue 1: week of December 16, 2026</title>
+    <link href="https://otcmgrove.github.io/contest-brief/issues/2026-W51.html"/>
+    <id>https://otcmgrove.github.io/contest-brief/issues/2026-W51.html</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <summary>Eight contests that are free to enter, pay real cash, and still have time left. Each one lists the prize, the deadline in Eastern Time, the effort, and how crowded it looks. Below that is what we skipped this week, and why.</summary>
+    <content type="html">&lt;h1&gt;Issue 1: week of December 16, 2026&lt;/h1&gt;
+&lt;p class=&quot;muted&quot;&gt;Checked Wednesday, Dec 16, 2026, about 10 AM ET. Deadlines are shown in US Eastern Time (ET).&lt;/p&gt;
+&lt;p&gt;Eight contests that are free to enter, pay real cash, and still have time left. Each one lists the prize, the deadline in Eastern Time, the effort, and how crowded it looks. Below that is what we skipped this week, and why.&lt;/p&gt;
+&lt;section&gt;
+&lt;h2&gt;Worth your time this week (8)&lt;/h2&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;1. &lt;a href=&quot;https://opengame.io/jam&quot; rel=&quot;noopener&quot;&gt;OpenGame Game Jam #1&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$100,000 cash pool. Each of the 10 genre tracks pays its top three: $2,500, $1,500 and $1,000.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Fri Dec 18, 2026, 11:59 PM PT (Sat Dec 19, 2:59 AM ET)&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;High: build a browser game (about 15-25 hours)&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Unknown: the entry count is not published. Split into 10 genre tracks, which gives more ways to place.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;Big cash pool with 30 paid genre places, and solo entries are allowed. Only 2 days left, though.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;2. &lt;a href=&quot;https://codeolympics.com/winter-2026/&quot; rel=&quot;noopener&quot;&gt;Code Olympics Winter Championship 2026&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$2,000 in prizes: $800 for the overall champion and $300 for the gold in each of the four lanes. Silver and bronze get medals only.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Build window Fri Dec 18, 1:00 PM ET to Mon Dec 21, 1:00 PM ET&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0 (the site says &amp;quot;Free to enter&amp;quot;)&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;Medium: one 72-hour weekend&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Likely small: earlier editions judged 89 projects in total. This edition&amp;#x27;s count is not published.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;Free, and AI tools are allowed if you disclose them. Past fields were small, though only five places pay cash.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;3. &lt;a href=&quot;https://www.wemakedevs.org/hackathons/nightshift&quot; rel=&quot;noopener&quot;&gt;Night Shift hackathon (WeMakeDevs)&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$1,500, $1,000 and $1,000 in cash (three prizes). The page headline says &amp;quot;$5,000 in prizes&amp;quot;; the bonus prizes are gadgets.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Wed Dec 23, 2026, 11:59 PM IST (1:29 PM ET)&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0 (free tools: Tirion, Omega, and SonarQube for public repos)&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;High: about 15-25 hours, including a 6-hour unattended run&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Unknown: the entry count is not published.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;Only three cash prizes, but the task is a good fit for people who build AI agents, and the social-post bonus is optional.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;4. &lt;a href=&quot;https://wsdm2027-cup.github.io/agenticsearch/&quot; rel=&quot;noopener&quot;&gt;WSDM Cup 2027: Agentic Search&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$10,000 cash: Gold $3,000, two Silver at $2,000, three Bronze at $1,000.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Register by Sun Dec 27, 2026 (hard cutoff). Final submissions due Fri Feb 5, 2027.&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0 (free registration form; presenting online is allowed)&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;High: about 20-30 hours of AI retrieval work&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Unknown: an academic contest, and team counts are not published.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;Six teams get paid, and winners can present online. You must register by Dec 27 or you can&amp;#x27;t take part.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;5. &lt;a href=&quot;https://dev.to/challenges/sentry-2026-12-02&quot; rel=&quot;noopener&quot;&gt;Sentry Agent Tracing Challenge (DEV)&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$3,000 in prizes across three winners.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Sun Dec 27, 2026, 11:59 PM PST (Mon Dec 28, 2:59 AM ET)&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0 (the rules say &amp;quot;no purchase necessary&amp;quot;)&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;Medium: about 6-10 hours to trace an AI agent and write it up&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Unknown: the entry count is not shown publicly.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;A judged write-up, so clear, careful work counts more than raw volume. Needs free DEV and Sentry accounts.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;6. &lt;a href=&quot;https://autoprize.org/&quot; rel=&quot;noopener&quot;&gt;autoprize: beat OpenBLAS at matrix multiply&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$1,000 to whoever leads on points when the round closes.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Fri Jan 1, 2027, 23:59 UTC (6:59 PM ET)&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0 (no account needed; enter with a handle)&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;Medium: about 6-12 hours of C speed tuning&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Medium: 16 entrants on the leaderboard today.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;Small field, judged by machine in seconds, AI agents are allowed, and new rounds run every month. Only first place pays.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;7. &lt;a href=&quot;https://www.kaggle.com/competitions/petfinder-ai-fur-good&quot; rel=&quot;noopener&quot;&gt;PetFinder.my - AI Fur Good (Kaggle)&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$50,000 cash pool. Main track pays $20,000, $10,000 and $5,000.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Sun Feb 28, 2027, 11:59 PM UTC (6:59 PM ET)&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0 (Kaggle account)&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;High: about 20-40 hours to build a working fundraising app&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Low: 27 teams today.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;A big pool with a very small field so far. You need a working app, a notebook and a short demo video.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;
+&lt;h3&gt;8. &lt;a href=&quot;https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1&quot; rel=&quot;noopener&quot;&gt;CellOS Brain Challenge (VIDraft / FINAL-Bench)&lt;/a&gt;&lt;/h3&gt;
+&lt;dl&gt;&lt;dt&gt;Prize&lt;/dt&gt;&lt;dd&gt;$5,000: $500 for each of nine track winners, plus $500 for the overall winner.&lt;/dd&gt;&lt;dt&gt;Deadline (ET)&lt;/dt&gt;&lt;dd&gt;Wed Mar 31, 2027, 11:59 PM Korea time (10:59 AM ET)&lt;/dd&gt;&lt;dt&gt;Cost to enter&lt;/dt&gt;&lt;dd&gt;$0 (Hugging Face login)&lt;/dd&gt;&lt;dt&gt;Effort&lt;/dt&gt;&lt;dd&gt;Low to medium: about 4-8 hours&lt;/dd&gt;&lt;dt&gt;Crowd&lt;/dt&gt;&lt;dd&gt;Unknown: not published.&lt;/dd&gt;&lt;dt&gt;Why it&amp;#x27;s worth your time&lt;/dt&gt;&lt;dd&gt;Ten separate cash prizes on a scored leaderboard, with months left to try.&lt;/dd&gt;&lt;/dl&gt;
+&lt;/article&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Skipped, and why (6)&lt;/h2&gt;
+&lt;ul class=&quot;plain&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://cognizant-agenticweb.devpost.com/&quot; rel=&quot;noopener&quot;&gt;Open Agentic Web Challenge (Devpost)&lt;/a&gt;: Too crowded: 6,761 participants for $10,000 in cash. Deadline Jan 11, 2027.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://cloud9.devpost.com/&quot; rel=&quot;noopener&quot;&gt;Cloud9 x JetBrains: Sky&amp;#x27;s The Limit (Devpost)&lt;/a&gt;: Too crowded: 3,622 participants for $25,000 in cash. Deadline Jan 12, 2027.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.kaggle.com/competitions/physical-engineerings-last-exam&quot; rel=&quot;noopener&quot;&gt;Google Agent Harness on Physical-Engineering&amp;#x27;s Last Exam (Kaggle)&lt;/a&gt;: Too crowded for the odds: 292 teams, and only the top 3 are paid. Deadline Jan 5, 2027.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://dorahacks.io/hackathon/bytex-trading-engine&quot; rel=&quot;noopener&quot;&gt;Bytex Open-Source Trading Engine Hackathon (DoraHacks)&lt;/a&gt;: Too crowded: the Bytex GitHub repo already has 1,113 pull requests, while there are 65 paid slots of $5 to $50. Deadline Jan 6, 2027.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://developerweek-2027-hackathon.devpost.com/&quot; rel=&quot;noopener&quot;&gt;DeveloperWeek 2027 Hackathon, online track (Devpost)&lt;/a&gt;: Wait and see: sponsor cash prizes ($1,000 each) say &amp;quot;Coming in January 2027&amp;quot;, and the overall prize is gadgets and passes, not cash. 753 participants so far.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://hackquest.io/hackathons/2026-Bittensor-Global-Hackathon&quot; rel=&quot;noopener&quot;&gt;Bittensor Global Hackathon (HackQuest)&lt;/a&gt;: Crowded: 504 participants for $17,000. Deadline Jan 19, 2027.&lt;/li&gt;&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section&gt;
+&lt;h2&gt;Worth a look, with a catch&lt;/h2&gt;
+&lt;p class=&quot;muted&quot;&gt;These pay cash and are free to enter, but each has a condition or a heavy requirement. Check the rules before you start.&lt;/p&gt;
+&lt;ul class=&quot;plain&quot;&gt;&lt;li&gt;&lt;a href=&quot;https://itch.io/jam/tripo-game-jam-chapter-zero&quot; rel=&quot;noopener&quot;&gt;Tripothon S1.5 Game Jam: Chapter Zero (Tripo AI)&lt;/a&gt;: Many cash awards and 310 joined, but the jam asks you to use Tripo&amp;#x27;s 3D tools, and the free plan has export limits. Submissions close Jan 31, 2027, 11:59 PM UTC+8 (10:59 AM ET).&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.nourishchallenge.org/&quot; rel=&quot;noopener&quot;&gt;NIH NOURISH Autoimmunity Digital Health Challenge, Phase 1&lt;/a&gt;: Up to 10 prizes of $20,000, due Jan 8, 2027, 8 PM ET. Needs a working prototype, a 6-page write-up and a demo video, and cash prizes are for U.S. citizens or permanent residents.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.drivendata.org/competitions/314/data-to-discovery-propose/&quot; rel=&quot;noopener&quot;&gt;NASA Data to Discovery, Phase 1 (DrivenData)&lt;/a&gt;: Up to 10 proposals win at least $15,000 each; 206 joined. Due Feb 23, 2027. It is a written research proposal, and winners must continue to Phase 2A to be paid.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://luma.com/jdrcdows&quot; rel=&quot;noopener&quot;&gt;Frontier Security Hackathon 2027 (December Labs)&lt;/a&gt;: $3,000+ in prizes ($1,000 grand prize, $400 track prizes), online Jan 15-17, 2027. Includes an offensive (attack) track; we only note the defensive tracks.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/&quot; rel=&quot;noopener&quot;&gt;ContextCon: Remember Everything (Yugabyte / HackerEarth)&lt;/a&gt;: $10,000 pool, free to enter, due Jan 17, 2027, 11:59 PM PT. Must build on Meko. Crowd size not published.&lt;/li&gt;&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section class=&quot;note&quot;&gt;
+&lt;p&gt;Prizes, dates and counts come from each contest&#x27;s own public page on the check date. Rules can change, so read the official page before you enter. Crowd levels are our rough judgment. Spot a mistake? &lt;a href=&quot;https://github.com/OTCMGrove/contest-brief/issues&quot;&gt;Open a GitHub issue&lt;/a&gt;.&lt;/p&gt;
+&lt;/section&gt;</content>
+  </entry>
+</feed>
